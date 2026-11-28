@@ -1,0 +1,15 @@
+# Notebooks, analysis scripts and make_key_figures.py (CPU, saved results only). Versions confirmed locally (Python 3.10.4):
+numpy==1.22.4
+scipy==1.10.0
+matplotlib==3.6.3
+pandas==1.5.2
+# To execute the notebooks (not pinned; any recent version):
+jupyter
+ipykernel
+# Model runs on GPU (run_phase1.py, run_phase2.py, killtest.py, ...). Not pinned: not installed on the machine where this
+# repo was assembled. The cluster runs used a recent PyTorch (CUDA) and a transformers release that supports Gemma-2 / Llama-3.1.
+torch
+transformers
+huggingface_hub
+safetensors
+accelerate

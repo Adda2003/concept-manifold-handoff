@@ -1,0 +1,12 @@
+{
+ "model": "<PROJECT_DIR>/models/gemma-2-2b",
+ "probe": ". The day mentioned is",
+ "accuracy": 0.8690476190476191,
+ "all": {
+  ". So today is": 0.45476190476190476,
+  ". The day mentioned is": 0.8690476190476191,
+  ". In other words, the day is": 0.7976190476190477,
+  ". That day was a": 0.6452380952380953,
+  ". The day of the week in that sentence is": 0.23095238095238096
+ }
+}

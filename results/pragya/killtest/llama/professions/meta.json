@@ -1,0 +1,115 @@
+{
+ "model": "<PROJECT_DIR>/models/llama-3.1-8b",
+ "concept": "professions",
+ "kind": "categorical",
+ "labels": [
+  "doctor",
+  "teacher",
+  "lawyer",
+  "nurse",
+  "farmer",
+  "pilot",
+  "chef",
+  "engineer",
+  "artist",
+  "writer",
+  "soldier",
+  "driver",
+  "baker",
+  "judge",
+  "scientist",
+  "singer"
+ ],
+ "words": [
+  [
+   "doctor"
+  ],
+  [
+   "teacher"
+  ],
+  [
+   "lawyer"
+  ],
+  [
+   "nurse"
+  ],
+  [
+   "farmer"
+  ],
+  [
+   "pilot"
+  ],
+  [
+   "chef"
+  ],
+  [
+   "engineer"
+  ],
+  [
+   "artist"
+  ],
+  [
+   "writer"
+  ],
+  [
+   "soldier"
+  ],
+  [
+   "driver"
+  ],
+  [
+   "baker"
+  ],
+  [
+   "judge"
+  ],
+  [
+   "scientist"
+  ],
+  [
+   "singer"
+  ]
+ ],
+ "dropped": [],
+ "n_prompts": 192,
+ "probe": ". The job mentioned is",
+ "probe_accs": {
+  ". The job mentioned is": 0.96875,
+  ". The profession mentioned is": 0.9427083333333334
+ },
+ "clean_acc": 0.96875,
+ "clean_acc_train": 0.953125,
+ "clean_acc_test": 1.0,
+ "n_layers": 32,
+ "n_items": 64,
+ "n_finder": 30,
+ "alphas": [
+  0,
+  0.05,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  1.0,
+  1.1,
+  1.2,
+  1.3,
+  1.4,
+  1.5,
+  1.75,
+  2.0,
+  2.5,
+  3.0,
+  4.0,
+  5.0,
+  6.0,
+  8.0
+ ]
+}

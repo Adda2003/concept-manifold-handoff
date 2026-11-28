@@ -1,0 +1,13 @@
+{
+ "model": "<PROJECT_DIR>/models/llama-3.1-8b",
+ "concept": "days",
+ "probe": ". The day mentioned is",
+ "accuracy": 0.9071428571428571,
+ "all": {
+  ". So today is": 0.22142857142857142,
+  ". The day mentioned is": 0.9071428571428571,
+  ". In other words, the day is": 0.8357142857142857,
+  ". That day was a": 0.8761904761904762,
+  ". The day of the week in that sentence is": 0.9071428571428571
+ }
+}

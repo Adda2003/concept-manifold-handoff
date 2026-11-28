@@ -1,0 +1,10 @@
+{
+ "concept": "days",
+ "probe": ". The day mentioned is",
+ "n": 420,
+ "clean_acc": 0.8690476190476191,
+ "n_blocks": 26,
+ "names_single_token": true,
+ "example": "It's the crack of dawn on Monday. The day mentioned is",
+ "token": "last token of prompt+probe"
+}

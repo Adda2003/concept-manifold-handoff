@@ -1,0 +1,15 @@
+#!/bin/bash
+# Generic PBS job template (one A100-80GB). Fill in <PBS_PROJECT>, the queue, and the python command line.
+#PBS -N p4-job
+#PBS -P <PBS_PROJECT>
+#PBS -q debug
+#PBS -l select=1:ncpus=4:ngpus=1
+#PBS -l walltime=02:00:00
+#PBS -j oe
+#PBS -o logs/p4-job.log
+export P4_HOME=${P4_HOME:-$HOME/p4}          # project folder holding this repo, models/ and results/
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1   # models are pre-downloaded into $P4_HOME/models
+source $P4_HOME/env.sh                        # your environment setup (module loads / venv)
+cd $P4_HOME
+# example: kill test for one concept on Gemma-2-2B (all layers, TF32)
+python scripts/killtest.py --model models/gemma-2-2b --concept colours --out results/killtest/2b/colours --layers all --tf32 --max-minutes 16

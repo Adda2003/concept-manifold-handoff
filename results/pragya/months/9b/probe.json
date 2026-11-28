@@ -1,0 +1,13 @@
+{
+ "model": "<PROJECT_DIR>/models/gemma-2-9b",
+ "concept": "months",
+ "probe": ". The month of the year in that sentence is",
+ "accuracy": 0.9888888888888889,
+ "all": {
+  ". The month mentioned is": 0.8847222222222222,
+  ". So the month is": 0.9375,
+  ". In other words, the month is": 0.9541666666666667,
+  ". That month was": 0.9805555555555555,
+  ". The month of the year in that sentence is": 0.9888888888888889
+ }
+}

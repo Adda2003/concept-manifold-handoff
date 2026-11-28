@@ -1,0 +1,42 @@
+MATCHED SUCCESS (mean over seeds that reach the level; 95% bootstrap CI over prompts)
+  L method     lvl seeds   alpha  KL(cf||steer)                KL non-day                   NLL damage                   offdist    maha
+ 20 circle     0.5 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 20 circle     0.8 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 20 circle    0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 20 path       0.5 5/5     0.788  0.019 [0.018, 0.021]         0.015 [0.014, 0.017]         0.013 [0.009, 0.018]            1.41    6.63
+ 20 path       0.8 1/5     1.089  0.015 [0.013, 0.020]         0.013 [0.011, 0.019]         0.016 [0.007, 0.027]            1.56    5.29
+ 20 path      0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 20 meandiff   0.5 5/5     0.557  0.018 [0.016, 0.019]         0.015 [0.014, 0.016]         0.009 [0.006, 0.012]            1.47    6.05
+ 20 meandiff   0.8 5/5     0.706  0.016 [0.014, 0.017]         0.014 [0.013, 0.016]         0.013 [0.009, 0.018]            1.45    5.37
+ 20 meandiff  0.95 5/5     0.903  0.015 [0.013, 0.016]         0.014 [0.013, 0.016]         0.016 [0.012, 0.022]            1.42    4.88
+ 20 sae        0.5 5/5     3.281  0.023 [0.021, 0.024]         0.016 [0.015, 0.018]         0.023 [0.019, 0.028]            2.92   15.56
+ 20 sae        0.8 1/5     1.072  0.014 [0.012, 0.017]         0.013 [0.011, 0.016]         0.008 [0.003, 0.017]            1.63    6.10
+ 20 sae       0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 20 random     0.5 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 20 random     0.8 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 20 random    0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 circle     0.5 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 circle     0.8 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 circle    0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 path       0.5 5/5     0.885  0.020 [0.018, 0.021]         0.016 [0.014, 0.017]         0.000 [-0.001, 0.001]           1.35    6.91
+ 31 path       0.8 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 path      0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 meandiff   0.5 5/5     0.708  0.019 [0.017, 0.020]         0.016 [0.014, 0.017]         -0.000 [-0.001, 0.000]          1.39    5.89
+ 31 meandiff   0.8 5/5     0.989  0.017 [0.015, 0.018]         0.015 [0.014, 0.017]         0.001 [-0.000, 0.001]           1.36    5.08
+ 31 meandiff  0.95 5/5     1.336  0.016 [0.014, 0.017]         0.015 [0.014, 0.017]         0.002 [0.001, 0.003]            1.42    6.30
+ 31 sae        0.5 5/5     4.314  0.026 [0.024, 0.027]         0.018 [0.017, 0.020]         0.029 [0.023, 0.036]            3.77   26.75
+ 31 sae        0.8 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 sae       0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 random     0.5 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 random     0.8 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 31 random    0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+
+HYPOTHESIS: Spearman(distance, KL(cf||steer)) over matched points (method x seed x level)
+  layer  20 offdist  rho = 0.025 [-0.142, 0.383]  n = 27
+  layer  20 maha     rho = 0.750 [0.558, 0.872]  n = 27
+  layer  31 offdist  rho = 0.623 [0.314, 0.748]  n = 25
+  layer  31 maha     rho = 0.761 [0.576, 0.787]  n = 25
+  layer all offdist  rho = 0.218 [0.092, 0.462]  n = 52
+  layer all maha     rho = 0.762 [0.593, 0.786]  n = 52
+
+model <PROJECT_DIR>/models/gemma-2-9b; probe '. The day of the week in that sentence is' (clean acc 0.976); 50 result files; random SAE: False

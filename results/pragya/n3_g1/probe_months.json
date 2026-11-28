@@ -1,0 +1,11 @@
+{
+ "probe": ". The month mentioned is",
+ "accuracy": 0.9916666666666667,
+ "all": {
+  ". The month mentioned is": 0.9916666666666667,
+  ". So the month is": 0.8833333333333333,
+  ". In other words, the month is": 0.8555555555555555,
+  ". That month was": 0.8319444444444445,
+  ". The month of the year in that sentence is": 0.8513888888888889
+ }
+}

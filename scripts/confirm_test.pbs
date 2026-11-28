@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N cf-test
+#PBS -P <PBS_PROJECT>
+#PBS -q debug
+#PBS -l select=1:ncpus=4:ngpus=1
+#PBS -l walltime=00:30:00
+#PBS -j oe
+#PBS -o logs/confirm/cf-test.log   # relative to the qsub directory; create it first
+export P4_HOME=${P4_HOME:-$HOME/p4}   # your project folder
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+source $P4_HOME/env.sh   # your environment setup (module loads / venv)
+cd $P4_HOME
+python scripts/confirm_tokcheck.py
+python scripts/killtest.py --model models/gemma-2-9b --concept planets --out results/confirm_smoke/9b/planets --layers 20,21 --handoff --tf32 --max-minutes 18

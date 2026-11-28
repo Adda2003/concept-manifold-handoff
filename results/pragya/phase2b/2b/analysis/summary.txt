@@ -1,0 +1,28 @@
+MATCHED SUCCESS (mean over seeds that reach the level; 95% bootstrap CI over prompts)
+  L method     lvl seeds   alpha  KL(cf||steer)                KL non-day                   NLL damage                   offdist    maha
+ 12 circle     0.5 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 12 circle     0.8 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 12 circle    0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 12 path       0.5 5/5     0.703  0.038 [0.036, 0.039]         0.018 [0.017, 0.020]         0.009 [0.006, 0.012]            1.46    6.97
+ 12 path       0.8 5/5     0.863  0.022 [0.020, 0.023]         0.015 [0.014, 0.017]         0.010 [0.007, 0.013]            1.46    5.39
+ 12 path      0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 12 meandiff   0.5 5/5     0.459  0.047 [0.045, 0.049]         0.019 [0.018, 0.021]         0.003 [0.002, 0.005]            1.53    6.64
+ 12 meandiff   0.8 5/5     0.624  0.028 [0.026, 0.029]         0.017 [0.015, 0.018]         0.006 [0.003, 0.009]            1.52    5.59
+ 12 meandiff  0.95 1/5     0.822  0.022 [0.015, 0.022]         0.017 [0.013, 0.018]         0.009 [0.005, 0.016]            1.62    5.06
+ 12 circle4    0.5 5/5     0.618  0.036 [0.035, 0.038]         0.018 [0.017, 0.019]         0.005 [0.003, 0.007]            1.56    6.73
+ 12 circle4    0.8 2/5     0.849  0.022 [0.018, 0.026]         0.015 [0.013, 0.018]         0.008 [0.004, 0.014]            1.57    5.87
+ 12 circle4   0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+ 12 circle6    0.5 5/5     0.482  0.048 [0.045, 0.050]         0.020 [0.018, 0.021]         0.004 [0.002, 0.006]            1.55    6.85
+ 12 circle6    0.8 5/5     0.638  0.030 [0.029, 0.032]         0.017 [0.016, 0.018]         0.006 [0.004, 0.009]            1.53    5.85
+ 12 circle6   0.95 2/5     0.804  0.020 [0.016, 0.024]         0.015 [0.012, 0.017]         0.009 [0.004, 0.014]            1.54    5.09
+ 12 circlecurve  0.5 5/5     0.703  0.038 [0.036, 0.039]         0.018 [0.017, 0.019]         0.007 [0.004, 0.010]            1.46    6.91
+ 12 circlecurve  0.8 5/5     0.868  0.022 [0.020, 0.023]         0.015 [0.014, 0.016]         0.008 [0.005, 0.011]            1.46    5.34
+ 12 circlecurve 0.95 0/5       nan  n/r                          n/r                          n/r                              nan     nan
+
+HYPOTHESIS: Spearman(distance, KL(cf||steer)) over matched points (method x seed x level)
+  layer  12 offdist  rho = 0.344 [0.235, 0.576]  n = 50
+  layer  12 maha     rho = 0.809 [0.788, 0.890]  n = 50
+  layer all offdist  rho = 0.344 [0.235, 0.576]  n = 50
+  layer all maha     rho = 0.809 [0.788, 0.890]  n = 50
+
+model <PROJECT_DIR>/models/gemma-2-2b; probe '. The day mentioned is' (clean acc 0.869); 30 result files; random SAE: False

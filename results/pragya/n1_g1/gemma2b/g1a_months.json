@@ -1,0 +1,10 @@
+{
+ "concept": "months",
+ "probe": ". The month mentioned is",
+ "n": 720,
+ "clean_acc": 0.9916666666666667,
+ "n_blocks": 26,
+ "names_single_token": true,
+ "example": "It's the first day of January. The month mentioned is",
+ "token": "last token of prompt+probe"
+}
