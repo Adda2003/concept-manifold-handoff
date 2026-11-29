@@ -1,6 +1,6 @@
 # Location Beats Shape: A Token Hand-off Decides Where Concept Manifolds Can Be Steered
 
-Report: the final PDF will be added to `report/` at submission.
+Report: [`report/Group6_2026AIY7509_report.pdf`](report/Group6_2026AIY7509_report.pdf).
 
 Course project (Trustworthy LLMs, project 04: "Beyond Linear Directions: Discovering and Steering Concept Manifolds in LLMs").
 Code, saved result summaries and notebooks that reproduce the report's figures and tables.
@@ -9,9 +9,9 @@ Code, saved result summaries and notebooks that reproduce the report's figures a
 
 1. Days and months form circles in the residual stream of Gemma-2-2B, Gemma-2-9B and Llama-3.1-8B, and Gemma Scope SAEs split the day circle into many one-day features (Gemma-2-2B block 12: 6 features rebuild 80% of the circle plane; block 20 never reaches 80%).
 2. At matched steering success, moving along the circle does not cause less damage than adding a mean difference. A flat 2-D circle reaches only 23-43% success on days; adding the off-plane class offset makes it tie mean-difference.
-3. SAE-feature steering needs larger pushes, ends up farther from normal activations (Mahalanobis distance to the target 15-27 vs 6-7) and does more general damage than mean-difference steering.
-4. What decides whether steering works is location, not shape: within a few layers the concept moves from the concept word to the answer (readout) token. Before this hand-off only the concept word can be steered, after it only the answer token. It holds for 18 concepts in three models at a stable relative depth and does not move when the concept-to-answer gap grows from 5 to 72 tokens.
-5. A pre-registered rule for choosing the steering site (patch-scan finder, no layer sweep) passed its kill test (GO on both models) but failed its confirmatory test on 8 new concepts (wins 5/5/7 of 8, bar 6 in two models: not confirmed).
+3. For days, SAE-feature steering needs larger pushes and ends up farther from the target day's activations (Mahalanobis distance to the target 15-27 vs 6-7) than mean-difference steering; for months it matched mean-difference. This holds for the Gemma Scope 16k SAEs we used.
+4. Where the vector is added mattered more than its shape: within a few layers the concept moves from the concept word to the answer (readout) token. After this hand-off, steering the concept word fails, while the answer token can be steered after it and also some blocks before it. We find the hand-off for 18 concepts in Gemma-2-2B and Llama-3.1-8B and 10 in Gemma-2-9B, at a similar relative depth within Gemma and earlier in Llama; it moved by at most one block in 5 of 6 settings when the concept-to-answer gap grew from 5 to 72 tokens. All claims are for single-position residual steering.
+5. A pre-registered rule for choosing the steering site (patch-scan finder, no layer sweep) passed its kill test only weakly (GO on both models, but one criterion held by design and a stricter addendum failed), and its confirmatory test on 8 new concepts did not confirm (wins 5/5/7 of 8, bar 6 in two models).
 
 ## Folder structure
 
